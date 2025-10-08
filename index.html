@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cashy - Tu Asistente de Finanzas Personales</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #f8f9fa;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        nav a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .home-section {
+            text-align: center;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature {
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .privacy-section {
+            display: none;
+        }
+
+        .privacy-section.active,
+        .home-section.active {
+            display: block;
+        }
+
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        h3 {
+            color: #764ba2;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #764ba2;
+        }
+
+        .last-updated {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>💰 Cashy</h1>
+        <p class="tagline">Tu asistente inteligente de finanzas personales por WhatsApp</p>
+    </header>
+
+    <nav>
+        <a href="#" onclick="showSection('home'); return false;">Inicio</a>
+        <a href="#privacidad" onclick="showSection('privacy'); return false;">Política de Privacidad</a>
+    </nav>
+
+    <div class="container">
+        <section id="home" class="home-section active">
+            <h2>Gestiona tus finanzas de forma simple</h2>
+            <p>Cashy es tu asistente personal de finanzas que te ayuda a registrar gastos, ingresos y mantener el control de tu dinero, todo desde WhatsApp.</p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">📊</div>
+                    <h3>Control Total</h3>
+                    <p>Registra tus gastos e ingresos al instante y visualiza tu balance en tiempo real.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Seguro y Privado</h3>
+                    <p>Tus datos están protegidos y solo tú tienes acceso a tu información financiera.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <h3>Desde WhatsApp</h3>
+                    <p>Sin apps que instalar. Usa la aplicación que ya conoces y usas todos los días.</p>
+                </div>
+            </div>
+
+            <a href="https://wa.me/TU_NUMERO" class="cta-button">Comenzar con Cashy</a>
+        </section>
+
+        <section id="privacy" class="privacy-section">
+            <h2>Política de Privacidad</h2>
+            <p class="last-updated"><strong>Última actualización:</strong> Octubre 2025</p>
+
+            <p>En Cashy, nos comprometemos a proteger tu privacidad y tus datos personales. Esta Política de Privacidad explica cómo recopilamos, usamos, almacenamos y protegemos tu información cuando utilizas nuestro bot de WhatsApp para gestión de finanzas personales.</p>
+
+            <h3>1. Información que Recopilamos</h3>
+            <p>Para brindarte nuestros servicios, recopilamos la siguiente información:</p>
+            <ul>
+                <li><strong>Número de teléfono:</strong> Tu número de WhatsApp para identificarte y comunicarnos contigo.</li>
+                <li><strong>Datos financieros:</strong> Información sobre tus ingresos, gastos, categorías y cualquier dato que compartas voluntariamente con el bot para gestionar tus finanzas personales.</li>
+                <li><strong>Mensajes:</strong> El contenido de las conversaciones que mantienes con Cashy para procesar tus solicitudes.</li>
+                <li><strong>Metadatos:</strong> Fecha y hora de las interacciones para mejorar el servicio.</li>
+            </ul>
+
+            <h3>2. Cómo Usamos tu Información</h3>
+            <p>Utilizamos la información recopilada para:</p>
+            <ul>
+                <li>Proporcionar y mejorar nuestros servicios de gestión financiera personal.</li>
+                <li>Procesar y registrar tus transacciones, gastos e ingresos.</li>
+                <li>Generar reportes y estadísticas sobre tus finanzas personales.</li>
+                <li>Responder a tus consultas y brindarte soporte técnico.</li>
+                <li>Mejorar la funcionalidad y experiencia del usuario del bot.</li>
+                <li>Cumplir con obligaciones legales y regulatorias aplicables.</li>
+            </ul>
+
+            <h3>3. Base Legal para el Procesamiento de Datos</h3>
+            <p>Procesamos tus datos personales bajo las siguientes bases legales:</p>
+            <ul>
+                <li><strong>Consentimiento:</strong> Al usar Cashy, consientes el procesamiento de tus datos según lo descrito en esta política.</li>
+                <li><strong>Ejecución de contrato:</strong> Para proporcionar los servicios que has solicitado.</li>
+                <li><strong>Interés legítimo:</strong> Para mejorar nuestros servicios y garantizar la seguridad de la plataforma.</li>
+            </ul>
+
+            <h3>4. Compartir Información con Terceros</h3>
+            <p>Cashy NO vende, alquila ni comparte tu información personal con terceros para fines comerciales. Podemos compartir información únicamente en los siguientes casos:</p>
+            <ul>
+                <li><strong>WhatsApp/Meta:</strong> Utilizamos la API de WhatsApp Business, por lo que tus mensajes pasan por la infraestructura de Meta según sus propias políticas de privacidad.</li>
+                <li><strong>Proveedores de servicios:</strong> Empresas que nos ayudan a operar el servicio (hosting, almacenamiento de datos), bajo estrictos acuerdos de confidencialidad.</li>
+                <li><strong>Cumplimiento legal:</strong> Cuando sea requerido por ley, orden judicial o autoridades gubernamentales.</li>
+            </ul>
+
+            <h3>5. Almacenamiento y Seguridad de Datos</h3>
+            <p>Implementamos medidas de seguridad técnicas y organizativas para proteger tus datos:</p>
+            <ul>
+                <li>Encriptación de datos en tránsito y en reposo.</li>
+                <li>Acceso restringido a la información personal solo a personal autorizado.</li>
+                <li>Respaldos regulares para prevenir pérdida de datos.</li>
+                <li>Monitoreo continuo de seguridad y actualizaciones.</li>
+            </ul>
+            <p>Tus datos se almacenan en servidores seguros y se conservan solo durante el tiempo necesario para proporcionar el servicio o según lo requiera la ley.</p>
+
+            <h3>6. Retención de Datos</h3>
+            <p>Conservamos tu información personal mientras:</p>
+            <ul>
+                <li>Mantengas una cuenta activa con Cashy.</li>
+                <li>Sea necesario para cumplir con obligaciones legales.</li>
+                <li>Existan disputas legales o reclamaciones pendientes.</li>
+            </ul>
+            <p>Puedes solicitar la eliminación de tus datos en cualquier momento (ver sección "Tus Derechos").</p>
+
+            <h3>7. Tus Derechos</h3>
+            <p>Como usuario, tienes los siguientes derechos sobre tus datos personales:</p>
+            <ul>
+                <li><strong>Acceso:</strong> Solicitar una copia de los datos que tenemos sobre ti.</li>
+                <li><strong>Rectificación:</strong> Corregir datos inexactos o incompletos.</li>
+                <li><strong>Eliminación:</strong> Solicitar la eliminación de tus datos personales.</li>
+                <li><strong>Portabilidad:</strong> Recibir tus datos en un formato estructurado y de uso común.</li>
+                <li><strong>Oposición:</strong> Oponerte al procesamiento de tus datos en ciertas circunstancias.</li>
+                <li><strong>Retirar consentimiento:</strong> Retirar tu consentimiento en cualquier momento sin afectar la legalidad del procesamiento anterior.</li>
+            </ul>
+            <p>Para ejercer estos derechos, contáctanos a través de los medios indicados en la sección "Contacto".</p>
+
+            <h3>8. Cookies y Tecnologías de Seguimiento</h3>
+            <p>Cashy funciona exclusivamente a través de WhatsApp y no utiliza cookies en navegadores web. Sin embargo, WhatsApp puede usar sus propias tecnologías de seguimiento según su política de privacidad.</p>
+
+            <h3>9. Transferencias Internacionales de Datos</h3>
+            <p>Tus datos pueden ser transferidos y procesados en servidores ubicados fuera de tu país de residencia. Cuando esto ocurra, nos aseguramos de que se implementen las garantías adecuadas para proteger tu información conforme a las leyes aplicables de protección de datos.</p>
+
+            <h3>10. Menores de Edad</h3>
+            <p>Cashy no está dirigido a menores de 18 años. No recopilamos intencionalmente información de menores. Si descubrimos que hemos recopilado datos de un menor sin consentimiento parental, eliminaremos esa información de inmediato.</p>
+
+            <h3>11. Cambios a esta Política</h3>
+            <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Te notificaremos sobre cambios significativos a través de WhatsApp o actualizando la fecha de "Última actualización" en esta página. Te recomendamos revisar esta política periódicamente.</p>
+
+            <h3>12. Contacto</h3>
+            <p>Si tienes preguntas, inquietudes o solicitudes sobre esta Política de Privacidad o sobre cómo manejamos tus datos personales, puedes contactarnos:</p>
+            <ul>
+                <li><strong>Por WhatsApp:</strong> Enviando un mensaje a nuestro bot</li>
+                <li><strong>Correo electrónico:</strong> privacidad@cashy.com</li>
+            </ul>
+
+            <h3>13. Jurisdicción y Ley Aplicable</h3>
+            <p>Esta Política de Privacidad se rige por las leyes de Argentina y las regulaciones internacionales aplicables de protección de datos, incluyendo el RGPD cuando sea aplicable.</p>
+
+            <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
+            
+            <p><strong>Al utilizar Cashy, aceptas esta Política de Privacidad y el procesamiento de tus datos según lo descrito.</strong></p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Cashy. Todos los derechos reservados.</p>
+        <p>Tu privacidad es nuestra prioridad</p>
+    </footer>
+
+    <script>
+        function showSection(section) {
+            const homeSection = document.getElementById('home');
+            const privacySection = document.getElementById('privacy');
+            
+            if (section === 'home') {
+                homeSection.classList.add('active');
+                privacySection.classList.remove('active');
+                window.history.pushState({}, '', '/');
+            } else {
+                homeSection.classList.remove('active');
+                privacySection.classList.add('active');
+                window.history.pushState({}, '', '/privacidad');
+            }
+        }
+
+        // Manejar navegación al cargar la página
+        window.addEventListener('load', function() {
+            if (window.location.pathname === '/privacidad' || window.location.hash === '#privacidad') {
+                showSection('privacy');
+            }
+        });
+
+        // Manejar botón atrás/adelante del navegador
+        window.addEventListener('popstate', function() {
+            if (window.location.pathname === '/privacidad' || window.location.hash === '#privacidad') {
+                showSection('privacy');
+            } else {
+                showSection('home');
+            }
+        });
+    </script>
+</body>
+</html>
